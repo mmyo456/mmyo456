@@ -54,11 +54,11 @@
 
 [![](https://img.shields.io/badge/iPhone%2015%20Pro%20-Max-black?style=flat-square&logo=apple&logoColor=golden)](https://apple.com/)
 [![](https://img.shields.io/badge/iPad%20mini%206-black?style=flat-square&logo=apple&logoColor=golden)](https://apple.com/)
-[![](https://img.shields.io/badge/-27%20bate%201-167C80?style=flat-square&logo=ios)](https://beta.apple.com/)
+[![](https://img.shields.io/badge/-27.3%20bate%202-167C80?style=flat-square&logo=ios)](https://beta.apple.com/)
 
 [![](https://img.shields.io/badge/Nothing%20Phone-2-black?style=flat-square&logo=android&logoColor=golden)](https://nothing.tech)
 [![](https://img.shields.io/badge/Xiaomi%20Pad%206s%20-Pro-black?style=flat-square&logo=xiaomi&logoColor=golden)](https://xiaomi.com)
-[![](https://img.shields.io/badge/OS-Android16-green?style=flat-square&logo=android)](https://www.android.com/)
-[![](https://img.shields.io/badge/NothingOS-4.1-167C80?style=flat-square&logoColor=white)](https://nothing.tech)
+[![](https://img.shields.io/badge/OS-Android17-green?style=flat-square&logo=android)](https://www.android.com/)
+[![](https://img.shields.io/badge/NothingOS-5.0-167C80?style=flat-square&logoColor=white)](https://nothing.tech)
 
 ---
