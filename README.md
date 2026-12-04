@@ -30,11 +30,11 @@
 
 <!-- steam-box start -->
 ```text
-🎮 VRChat                           🕘 23001 hrs 9 mins
-🎮 VRCVideoCacher                   🕘 4659 hrs 17 mins
-🔫 Counter-Strike 2                 🕘 229 hrs 19 mins
-🎮 SteamVR                          🕘 8523 hrs 6 mins
-🎮 fpsVR                            🕘 316 hrs 15 mins
+🎮 VRChat                           🕘 23027 hrs 54 mins
+🎮 VRCVideoCacher                   🕘 4679 hrs 26 mins
+🎮 SteamVR                          🕘 8529 hrs 58 mins
+🎮 fpsVR                            🕘 323 hrs 7 mins
+🎮 VRHandsFrame                     🕘 1755 hrs 49 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
