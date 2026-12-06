@@ -32,7 +32,7 @@
 ```text
 🎮 VRChat                           🕘 23073 hrs 33 mins
 🎮 VRCVideoCacher                   🕘 4679 hrs 26 mins
-🎮 SteamVR                          🕘 8581 hrs 26 mins
+🎮 SteamVR                          🕘 8582 hrs 12 mins
 🎮 fpsVR                            🕘 368 hrs 48 mins
 🎮 VRHandsFrame                     🕘 1801 hrs 30 mins
 ```
