@@ -30,9 +30,9 @@
 
 <!-- steam-box start -->
 ```text
-🎮 VRChat                           🕘 23243 hrs 16 mins
+🎮 VRChat                           🕘 23259 hrs 3 mins
+🎮 VRCVideoCacher                   🕘 4808 hrs 27 mins
 🎮 SteamVR                          🕘 8667 hrs 31 mins
-🎮 VRCVideoCacher                   🕘 4793 hrs 1 mins
 🎮 XSOverlay                        🕘 2792 hrs 59 mins
 🎮 VRHandsFrame                     🕘 1873 hrs 11 mins
 ```
