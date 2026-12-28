@@ -30,11 +30,11 @@
 
 <!-- steam-box start -->
 ```text
-🎮 VRChat                           🕘 23471 hrs 37 mins
+🎮 VRChat                           🕘 23485 hrs 5 mins
 🎮 VRCVideoCacher                   🕘 4930 hrs 40 mins
-🎮 SteamVR                          🕘 8762 hrs 55 mins
-🎮 VRHandsFrame                     🕘 1950 hrs 51 mins
-🎮 OVR Advanced Settings            🕘 6527 hrs 31 mins
+🎮 SteamVR                          🕘 8778 hrs 51 mins
+🎮 OVR Advanced Settings            🕘 6531 hrs 6 mins
+🎮 VRHandsFrame                     🕘 1954 hrs 25 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
